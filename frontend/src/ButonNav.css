@@ -2,15 +2,15 @@
 button{
     all:unset;
     font-family: "Montserrat", sans-serif;
-    font-size: 24px;
+    font-size: 1.25vw;
     font-weight: 600;
     color: #ffffff;
-    padding-top: 7px;
-    padding-bottom: 7px;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-top: 0.36vw;
+    padding-bottom: 0.36vw;
+    padding-left: 1.04vw;
+    padding-right: 1.04vw;
 }
 button:focus{
-    border: 2px #ffffff solid;
-    border-radius: 4px;
+    border: 0.104vw #ffffff solid;
+    border-radius: 0.208vw;
 }

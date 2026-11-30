@@ -1,4 +1,5 @@
 import './App.css'
+import Background from './MainBackground'
 import Navbar from './NavBar'
 function App() {
   const ButoaneNavbar = ["Search","Login","Register"]
