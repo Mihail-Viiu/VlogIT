@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap');
+:root{
+    --vw:tan(atan2(100vw,1px));
+    --fs:clamp(48px,4vw,128px)
+}
+.mascote_alignment{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    margin-right: auto;
+    height: 100%;
+}
+.mascota{
+    position: absolute;
+    display: flex;
+    zoom:clamp(0.4, calc(var(--vw) / 3000), 0.7);
+    top: 10vh;
+    left: 20vw;
+}
+.testoasa_outline{
+    position: absolute;
+    display: flex;
+    zoom:clamp(0.4, calc(var(--vw) / 3000), 0.7);
+    left: 0vw;
+    bottom: -3vh;
+}
+.logo_centru{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-125%);
+}
+.vlogs{
+    font-family: "Finger Paint", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    display: flex;
+    position: absolute;
+    font-size: var(--fs);
+    left:50%;
+    top:50%;
+    transform: translate(-50%,0);
+}
+.selfie_stick{
+    display: flex;
+    position: absolute;
+    right: clamp(-35%,calc(-35% + 30% * (var(--vw) - 400) / 800),-5%);
+    bottom: -2.3%;
+    zoom: clamp(0.4, calc(var(--vw) / 2500), 0.7);
+}

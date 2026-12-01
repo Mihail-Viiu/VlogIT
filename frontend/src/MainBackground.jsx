@@ -1,14 +1,28 @@
+import Mascota from './assets/Group.png'
+import TestoasaOutline from './assets/Testoasa_hanorac.png'
+import SelfieStick from './assets/SelfieStick.png'
+import Logo from './Logo'
+import './MainBackground.css'
 function Background({width,height})
 {
     return(
-    <svg width={width} height={height} viewBox="0 0 1840 931" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M1 107.948V33.0345C1 15.3429 28.9276 1 63.3756 1H226.721" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-        <path d="M1 459.824V333.905" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-        <path d="M1839 342.53V459.823" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-        <path d="M257.8 930H63.3756C28.9276 930 1 915.657 1 897.966V804.081" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-        <path d="M1839 812.709V897.966C1839 915.657 1811.07 930 1776.62 930H1626.2" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-        <path d="M1610.05 1H1776.62C1811.07 1 1839 15.3429 1839 33.0345V114.84" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#322E33"/>
-    </svg>
+    <>
+        <div class="mascote_alignment">
+            <div class="mascota">    
+                <img src={Mascota}></img>
+            </div>
+            <div class="testoasa_outline">    
+                <img src={TestoasaOutline}></img>
+            </div>
+        </div>
+        <div class="logo_centru">
+          <Logo AccentColor="#2B4ED6" CircleColor="#000000" height="30%" width="50%" class="logo_centru"></Logo>
+        </div>
+        <p class="vlogs">VLOGS</p>
+        <div class="selfie_stick">
+            <img src={SelfieStick}></img>
+        </div>
+    </>
     )
 }
 export default Background
