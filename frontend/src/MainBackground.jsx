@@ -6,7 +6,13 @@ import './MainBackground.css'
 function Background({width,height})
 {
     return(
-    <>
+    <>  
+    <div class="Background">
+        <div class="BackgroundStanga">
+          <div class="ss"></div>
+          <div class="sm"></div> 
+          <div class="sj"></div>
+        </div>
         <div class="mascote_alignment">
             <div class="mascota">    
                 <img src={Mascota}></img>
@@ -22,6 +28,12 @@ function Background({width,height})
         <div class="selfie_stick">
             <img src={SelfieStick}></img>
         </div>
+                <div class="BackgroundDreapta">
+          <div class="ds"></div>
+          <div class="dm"></div>
+          <div class="dj"></div>
+        </div>
+    </div>
     </>
     )
 }

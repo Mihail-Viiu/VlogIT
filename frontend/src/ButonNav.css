@@ -16,3 +16,8 @@ button:focus {
     border: clamp(0.0625rem, 0.104vw, 0.125rem) #ffffff solid;
     border-radius: clamp(0.125rem, 0.208vw, 0.25rem);
 }
+
+.activ{
+    border: clamp(0.0625rem, 0.104vw, 0.125rem) #ffffff solid;
+    border-radius: clamp(0.125rem, 0.208vw, 0.25rem);
+}

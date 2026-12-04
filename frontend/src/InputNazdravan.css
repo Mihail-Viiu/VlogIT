@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+input::-webkit-input-placeholder {
+     color: #ffffff; 
+     opacity: 1; 
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input_and_icon{
+    display: flex;
+    border-bottom: 1px solid #ffffff;
+    padding: 2px;
+    align-items: center;
+    justify-content: flex-start;
+    width: 75%;
+    margin-bottom: 8%;
+}
+.inputNazdravan{
+    all:unset;
+    width: 100%;
+    color: #ffffff;
+    margin: 10px;
+    font-family: 'Montserrat';
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.85vw, 1rem);
+    color: #ffffff;
+}

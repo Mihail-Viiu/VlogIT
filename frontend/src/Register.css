@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    display: flex;
+}
+.register_title{
+    display: flex;
+    font-family: 'Montserrat';
+    font-weight: bold;
+    font-size: clamp(1.5rem, 1.875vw, 2.25rem);
+    color: #ffffff;
+    text-align: center;
+}
+.register_background{
+    display: flex;
+    position: absolute;
+    top:50%;
+    left:50%;
+    min-width: 30%;
+    width: fit-content;
+    transform: translate(-50%,-45%);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2B4ED6;
+    border-radius: 2cqmin;
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-bottom: 3%;
+    box-shadow: 4px 4px 2px 2px rgba(0, 0, 0, 0.123);
+}
+.register_background>button{
+    all:unset;
+    font-family: 'Montserrat';
+    font-weight: bold;
+    font-size: clamp(1.5rem, 1.875vw, 2.25rem);
+    color: #ffffff;
+    background-color: #322E33;
+    justify-content: center;
+    align-items: center;
+    padding-top:2%;
+    padding-bottom: 2%;
+    padding-left: 20%;
+    padding-right: 20%;
+    border-radius: 8px;
+    box-shadow: 3px 3px 5px 1px rgba(0, 0, 0, 0.222);
+}
+.input_baban{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5%;
+}
+@media  (max-width: 48em){
+    .register_background{
+        width: 85%;
+        padding-bottom: 6%;
+    }
+    .input_baban{
+        width: 120%;
+    }
+    .register_background>button{
+        margin-top: -5%;
+    }
+}
