@@ -32,7 +32,24 @@ body{
     border-radius: 8px;
     box-shadow: 3px 3px 5px 1px rgba(0, 0, 0, 0.222);
 }
-
+.login_background>.google-btn{
+    all:unset;
+    cursor: pointer;
+    font-family: 'Montserrat';
+    font-weight: bold;
+    font-size: clamp(1.5rem, 1.875vw, 2.25rem);
+    color: #322E33;
+    background-color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    padding-top:2%;
+    padding-bottom: 2%;
+    padding-left: 18.5%;
+    padding-right: 18.5%;
+    border-radius: 8px;
+    box-shadow: 3px 3px 5px 1px rgba(0, 0, 0, 0.222);
+    margin-top: 2%;
+}
 .login_title{
     font-family: 'Montserrat';
     font-weight: bold;

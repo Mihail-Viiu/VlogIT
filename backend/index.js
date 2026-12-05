@@ -46,6 +46,8 @@ app.post("/login",(req, res) =>{
         if(user) {
             if(user.password === password) {
                 res.status(200).json({ message: "Success!" })
+            } else if (!user.password) {
+                res.status(400).json({ message: "Acest email folosește logarea cu Google!"}) 
             } else {
                 res.status(401).json({ message: "Parola este incorectă!" })
             }
@@ -53,7 +55,47 @@ app.post("/login",(req, res) =>{
             res.status(404).json({ message: "Nu exista un cont cu acest email!" })
         }
     })
-})
+});
+app.post("/forgotPassword", (req, res) => {
+    const {email} = req.body;
+    UserDataModel.findOne({email : email}).then(user => {
+        if(!user){
+            res.status(404).json({ message: "Nu a fost gasit niciun cont pentru email-ul introdus!"})
+        }
+    })
+});
+app.post('/google-login', async (req, res) => {
+    try {
+        const { access_token } = req.body;
+        if (!access_token) return res.status(400).json({ message: "Lipsește tokenul!" });
+
+        const r = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', {
+            headers: { Authorization: `Bearer ${access_token}` }
+        });
+        if (!r.ok) return res.status(401).json({ message: "Token Google invalid!" });
+
+        const gUser = await r.json();
+        if (!gUser.email_verified) {
+            return res.status(401).json({ message: "Email-ul Google nu este verificat!" });
+        }
+
+        const email = gUser.email.toLowerCase().trim();
+        let user = await UserDataModel.findOne({ email });
+
+        if (!user) {
+            user = await UserDataModel.create({
+                name: gUser.name,
+                email,
+                googleId: gUser.sub
+            });
+        }
+
+        res.status(200).json({ message: "Success!" });
+    } catch (err) {
+        console.error("Eroarea reala: ",err);
+        res.status(500).json({ message: "Eroare de server" });
+    }
+});
 app.listen(3001, ()=>{
     console.log("Ruleaza serverul")
-})
+});
